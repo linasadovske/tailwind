@@ -1,0 +1,345 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+    <nav aria-label="Global" class="flex items-center justify-between p-6 lg:px-8">
+        <div class="flex lg:flex-1">
+        <a href="#" class="-m-1.5 p-1.5">
+            <span class="text-3xl text-500">Area</span>
+        </a>
+        </div>
+        <div class="flex lg:hidden">
+        <button type="button" command="show-modal" commandfor="mobile-menu" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-black">
+            <span class="sr-only">Open main menu</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+        </button>
+        </div>
+        <div class="hidden lg:flex lg:gap-x-12">
+        <a href="#benefits" class="text-sm/6 font-semibold text-black">Benefits</a>
+        <a href="#specs" class="text-sm/6 font-semibold text-black">Specifications</a>
+        <a href="#success" class="text-sm/6 font-semibold text-black">How-to</a>
+        <a href="#contact" class="text-sm/6 font-semibold text-black">Contact Us</a>
+        </div>
+        <div class="hidden lg:flex lg:flex-1 lg:justify-end">
+        <a href="#" class="rounded-full px-5.5 py-3.5 text-white tracking-tight bg-brand hover:text-black hover:bg-brand-light text-sm/5 font-semibold inline-block group">Learn more <span aria-hidden="true" class="inline-block group-hover:-translate-y-1 transition-transform duration-700">&nearr;</span></a>
+        </div>
+    </nav>
+    <el-dialog>
+        <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
+        <div tabindex="0">
+            <el-dialog-panel class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-brand-100/50">
+            <div class="flex items-center justify-between">
+                <a href="#" class="-m-1.5 p-1.5">
+                    <span class="text-3xl text-500">Area</span>
+                </a>
+                <button id="open-dialog" type="button" command="close" commandfor="mobile-menu" class="-m-2.5 rounded-md p-2.5 text-black">
+                <span class="sr-only">Close menu</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6">
+                    <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                </button>
+            </div>
+            <div class="mt-6 flow-root">
+                <div class="py-6">
+                    <a href="#benefits" class="dialog-link border-t-gray-200 border-t-[0.5px] block py-7 text-sm/6 font-semibold text-black focus:bg-brand-300 active:bg-brand-300">Benefits</a>
+                    <a href="#specs" class="dialog-link border-t-gray-200 border-t-[0.5px] block py-7 text-sm/6 font-semibold text-black hover:text-brand">Specifications</a>
+                    <a href="#success" class="dialog-link border-t-gray-200 border-t-[0.5px] block py-7 text-sm/6 font-semibold text-black hover:text-brand">How-to</a>
+                    <a href="#contact" class="dialog-link border-t-gray-200 border-t-[0.5px] block py-7 text-sm/6 font-semibold text-black hover:text-brand">Contact Us</a>
+                </div>
+                <div class="py-6">
+                    <a href="#" class="rounded-full px-5.5 py-3.5 text-white tracking-tight bg-brand hover:text-black hover:bg-brand-light text-sm/5 font-semibold inline-block group">Learn more <span aria-hidden="true" class="inline-block group-hover:-translate-y-1 transition-transform duration-700">&nearr;</span></a>
+                </div>
+            </div>
+            </el-dialog-panel>
+        </div>
+        </dialog>
+    </el-dialog>
+    </header>
+    <section class="overflow-hidden reveal fade-up">
+        <div class="mx-auto px-6 lg:px-8 py-24 sm:py-12 text-center">
+            <h1 class="text-5xl md:text-7xl lg:text-9xl font-crimson md:py-12">
+            Browse everything.
+            </h1>
+            <picture>
+                <source srcset="./img/hero-img-xl.png" media="(min-width:1024px)">
+                <source srcset="./img/hero-img-md.png" media="(min-width:768px)">
+                <img src="./img/hero-img-xs.png" alt="Browse everything" class="mx-auto">
+            </picture>
+        </div>
+    </section>
+
+    <section class="overflow-hidden reveal fade-up" id="benefits">
+        <div class="mx-auto px-6 lg:px-8">
+            <div class="py-10 md:py-12 border-t-gray-200 border-t-[0.5px]">
+                <div class="text-sm/7 text-brand">Benefits</div>
+                <h2 class="font-crimson text-4xl md:text-5xl lg:text-6xl leading-normal">We’ve cracked the code.</h2>
+                <p class="text-gray-500 text-sm">Area provides real insights, without the data overload.</p>
+            </div>
+        </div>
+        <div class="mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="py-10 border-t-gray-200 border-t-[0.5px]">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="mb-4">
+                        <path d="M7.05305 3.4998C5.68305 4.8798 5.68305 7.0998 7.05305 8.4698L15.543 16.9498C16.123 17.5398 16.123 18.4998 15.543 19.0698C14.953 19.6598 14.003 19.6598 13.413 19.0698L9.17305 14.8298L10.233 13.7698L6.70305 10.2298L6.34305 10.5898L4.93305 9.1698C4.54305 8.7798 3.91305 8.7798 3.50305 9.1698L2.10305 10.5898C1.71305 10.9998 1.71305 11.6098 2.10305 11.9998L3.50305 13.4098L3.16305 13.7698L6.70305 17.2998L7.76305 16.2398L12.003 20.4998C13.373 21.8498 15.583 21.8498 16.953 20.4998C18.323 19.1198 18.323 16.8998 16.953 15.5398L8.46305 7.0498C7.88305 6.4598 7.88305 5.4998 8.46305 4.9298C9.05305 4.3398 10.003 4.3398 10.593 4.9298L14.833 9.1698L13.773 10.2298L17.303 13.7698L17.663 13.4098L19.073 14.8298C19.463 15.2198 20.103 15.2198 20.503 14.8298L21.903 13.4098C22.293 12.9998 22.293 12.3898 21.903 11.9998L20.503 10.5898L20.843 10.2298L17.303 6.6998L16.243 7.7598L12.003 3.4998C10.633 2.1498 8.42305 2.1498 7.05305 3.4998ZM2.81305 11.2898L4.22305 9.8798L5.64305 11.2898L4.22305 12.7098M18.363 12.7098L19.783 11.2898L21.193 12.7098L19.783 14.1198L18.363 12.7098Z" fill="black"/>
+                    </svg>
+                    <h3 class="mb-5 font-crimson text-lg">Amplify Insights</h3>
+                    <p class="text-gray-500 text-sm">Unlock data-driven decisions with comprehensive analytics, revealing key opportunities for strategic regional growth.</p>
+                </div>
+                <div class="py-10 border-t-gray-200 border-t-[0.5px]">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="mb-4">
+                        <path d="M17.9 17.39C17.64 16.59 16.89 16 16 16H15V13C15 12.7348 14.8946 12.4804 14.7071 12.2929C14.5196 12.1054 14.2652 12 14 12H8V10H10C10.2652 10 10.5196 9.89464 10.7071 9.70711C10.8946 9.51957 11 9.26522 11 9V7H13C13.5304 7 14.0391 6.78929 14.4142 6.41421C14.7893 6.03914 15 5.53043 15 5V4.59C17.93 5.77 20 8.64 20 12C20 14.08 19.2 15.97 17.9 17.39ZM11 19.93C7.05 19.44 4 16.08 4 12C4 11.38 4.08 10.78 4.21 10.21L9 15V16C9 16.5304 9.21071 17.0391 9.58579 17.4142C9.96086 17.7893 10.4696 18 11 18M12 2C10.6868 2 9.38642 2.25866 8.17317 2.7612C6.95991 3.26375 5.85752 4.00035 4.92893 4.92893C3.05357 6.8043 2 9.34784 2 12C2 14.6522 3.05357 17.1957 4.92893 19.0711C5.85752 19.9997 6.95991 20.7362 8.17317 21.2388C9.38642 21.7413 10.6868 22 12 22C14.6522 22 17.1957 20.9464 19.0711 19.0711C20.9464 17.1957 22 14.6522 22 12C22 10.6868 21.7413 9.38642 21.2388 8.17317C20.7362 6.95991 19.9997 5.85752 19.0711 4.92893C18.1425 4.00035 17.0401 3.26375 15.8268 2.7612C14.6136 2.25866 13.3132 2 12 2Z" fill="black"/>
+                    </svg>
+                    <h3 class="mb-5 font-crimson text-lg">Control Your Global Presence</h3>
+                    <p class="text-gray-500 text-sm">Manage and track satellite offices, ensuring consistent performance and streamlined operations everywhere.</p>
+                </div>
+                <div class="py-10 border-t-gray-200 border-t-[0.5px]">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="mb-4">
+                        <path d="M9 5C10.0609 5 11.0783 5.42143 11.8284 6.17157C12.5786 6.92172 13 7.93913 13 9C13 10.0609 12.5786 11.0783 11.8284 11.8284C11.0783 12.5786 10.0609 13 9 13C7.93913 13 6.92172 12.5786 6.17157 11.8284C5.42143 11.0783 5 10.0609 5 9C5 7.93913 5.42143 6.92172 6.17157 6.17157C6.92172 5.42143 7.93913 5 9 5ZM9 15C11.67 15 17 16.34 17 19V21H1V19C1 16.34 6.33 15 9 15ZM16.76 5.36C18.78 7.56 18.78 10.61 16.76 12.63L15.08 10.94C15.92 9.76 15.92 8.23 15.08 7.05L16.76 5.36ZM20.07 2C24 6.05 23.97 12.11 20.07 16L18.44 14.37C21.21 11.19 21.21 6.65 18.44 3.63L20.07 2Z" fill="black"/>
+                    </svg>
+                    <h3 class="mb-5 font-crimson text-lg">Remove Language Barriers</h3>
+                    <p class="text-gray-500 text-sm">Adapt to diverse markets with built-in localization for clear communication and enhanced user experience.</p>
+                </div>
+                <div class="py-10 border-t-gray-200 border-t-[0.5px]">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="mb-4">
+                        <path d="M3 14L3.5 14.07L8.07 9.5C7.89 8.85 8.06 8.11 8.59 7.59C9.37 6.8 10.63 6.8 11.41 7.59C11.94 8.11 12.11 8.85 11.93 9.5L14.5 12.07L15 12C15.18 12 15.35 12 15.5 12.07L19.07 8.5C19 8.35 19 8.18 19 8C19 7.46957 19.2107 6.96086 19.5858 6.58579C19.9609 6.21071 20.4696 6 21 6C21.5304 6 22.0391 6.21071 22.4142 6.58579C22.7893 6.96086 23 7.46957 23 8C23 8.53043 22.7893 9.03914 22.4142 9.41421C22.0391 9.78929 21.5304 10 21 10C20.82 10 20.65 10 20.5 9.93L16.93 13.5C17 13.65 17 13.82 17 14C17 14.5304 16.7893 15.0391 16.4142 15.4142C16.0391 15.7893 15.5304 16 15 16C14.4696 16 13.9609 15.7893 13.5858 15.4142C13.2107 15.0391 13 14.5304 13 14L13.07 13.5L10.5 10.93C10.18 11 9.82 11 9.5 10.93L4.93 15.5L5 16C5 16.5304 4.78929 17.0391 4.41421 17.4142C4.03914 17.7893 3.53043 18 3 18C2.46957 18 1.96086 17.7893 1.58579 17.4142C1.21071 17.0391 1 16.5304 1 16C1 15.4696 1.21071 14.9609 1.58579 14.5858C1.96086 14.2107 2.46957 14 3 14Z" fill="black"/>
+                    </svg>
+                    <h3 class="mb-5 font-crimson text-lg">Visualize Growth</h3>
+                    <p class="text-gray-500 text-sm">Generate precise, visually compelling reports that illustrate your growth trajectories across all regions.</p>
+                </div>
+            </div>
+        </div>
+        <div class="my-8 my-lg-16 mx-6 lg:mx-8">
+            <img src="./img/yifei-liu.jpg" alt="We’ve cracked the code" class="rounded-4xl object-cover h-[550px] h-md-[620px] w-full">
+        </div>
+    </section>
+
+    <section class="overflow-hidden" id="features">
+        <div class="mx-auto px-6 lg:px-8 py-10 md:py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                <div class="py-10 border-t-gray-200 border-t-[0.5px]">
+                    <h2 class="font-crimson text-4xl md:text-5xl lg:text-6xl leading-normal">See the Big Picture</h2>
+                    <p class="text-gray-500 text-sm mb-10">Area turns your data into clear, vibrant visuals that show you exactly what's happening in each region.</p>
+                    <div class="border-t-gray-200 border-t-[0.5px] flex pt-5 pr-5 mb-5">
+                        <div class="text-gray-500 text-sm font-bold mr-7">01</div>
+                        <div class="text-gray-500 text-sm">Spot Trends in Seconds: No more digging through numbers. </div>
+                    </div>
+                    <div class="border-t-gray-200 border-t-[0.5px] flex pt-5 pr-5 mb-5">
+                        <div class="text-gray-500 text-sm font-bold mr-7">02</div>
+                        <div class="text-gray-500 text-sm">Get Everyone on the Same Page: Share easy-to-understand reports with your team.  </div>
+                    </div>
+                    <div class="border-t-gray-200 border-t-[0.5px] flex pt-5 pr-5 mb-5">
+                        <div class="text-gray-500 text-sm font-bold mr-7">03</div>
+                        <div class="text-gray-500 text-sm">Make Presentations Pop: Interactive maps and dashboards keep your audience engaged.</div>
+                    </div>
+                    <div class="border-t-gray-200 border-t-[0.5px] flex pt-5 pr-5 mb-5">
+                        <div class="text-gray-500 text-sm font-bold mr-7">04</div>
+                        <div class="text-gray-500 text-sm">Your Global Snapshot: Get a quick, clear overview of your entire operation.</div>
+                    </div>
+                    <a href="#" class="rounded-full px-5.5 py-3.5 text-black tracking-tight bg-olive-light hover:text-white hover:bg-brand-light text-sm/5 font-semibold inline-block my-5">Discover More</a>
+                </div>
+                <div class="reveal fade-up">
+                    <img src="./img/rodion-kutsaiev.jpg" alt="See the Big Picture" class="rounded-4xl object-cover h-full">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="overflow-hidden reveal fade-up" id="specs">
+        <div class="mx-auto px-6 lg:px-8 py-10 md:py-12">
+            <div class="px-0 md:px-10 py-10 border-t-gray-200 border-t-[0.5px]">
+                <div class="text-center max-w-2xl mx-auto">
+                    <div class="text-sm/7 text-brand">Specs</div>
+                    <h2 class="font-crimson text-4xl md:text-5xl lg:text-6xl leading-normal">Why Choose Area?</h2>
+                    <p class="text-gray-500 text-sm">You need a solution that keeps up. That’s why we developed Area. A developer-friendly approach to streamline your business. </p>
+                     <a href="#" class="rounded-full px-5.5 py-3.5 text-black tracking-tight bg-olive-light hover:text-white hover:bg-brand-light text-sm/5 font-semibold inline-block my-5">Discover More</a>
+                </div>
+            </div>
+            <div class="overscroll-x-auto md:overscroll-x-none overflow-y-hidden md:overflow-y-none scroll-horizontal-specs md:grid md:grid-cols-3">
+                <div class="border-gray-200 border-[0.5px] rounded-2xl shadow-md">
+                    <div class="text-center px-7 py-8 font-semibold">Area</div>
+                    <div class="border-t-gray-500 border-t-[0.5px]">
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#485C11"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#485C11"/>
+                            </svg>
+                            Advanced AI insights
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#485C11"/>
+                            </svg>
+                            Seamless integration
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#485C11"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#485C11"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                    </div>
+                </div>
+                <div class="border-white border-[0.5px] rounded-2xl">
+                    <div class="text-center px-7 py-8 font-semibold text-gray-500">WebSurge</div>
+                    <div class="border-t-gray-500 border-t-[0.5px]">
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#6F6F6F"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#6F6F6F"/>
+                            </svg>
+                            Advanced AI insights
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="9" height="9" viewBox="0 0 9 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4.935 4.08333L8.16667 7.315V8.16667H7.315L4.08333 4.935L0.851667 8.16667H0V7.315L3.23167 4.08333L0 0.851667V0H0.851667L4.08333 3.23167L7.315 0H8.16667V0.851667L4.935 4.08333Z" fill="#6F6F6F"/>
+                            </svg>
+                            Seamless integration
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="9" height="9" viewBox="0 0 9 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4.935 4.08333L8.16667 7.315V8.16667H7.315L4.08333 4.935L0.851667 8.16667H0V7.315L3.23167 4.08333L0 0.851667V0H0.851667L4.08333 3.23167L7.315 0H8.16667V0.851667L4.935 4.08333Z" fill="#6F6F6F"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="9" height="9" viewBox="0 0 9 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4.935 4.08333L8.16667 7.315V8.16667H7.315L4.08333 4.935L0.851667 8.16667H0V7.315L3.23167 4.08333L0 0.851667V0H0.851667L4.08333 3.23167L7.315 0H8.16667V0.851667L4.935 4.08333Z" fill="#6F6F6F"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                    </div>
+                </div>
+                <div class="border-white border-[0.5px] rounded-2xl">
+                    <div class="text-center px-7 py-8 font-semibold text-gray-500">HyperView</div>
+                    <div class="border-t-gray-500 border-t-[0.5px]">
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#6F6F6F"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#6F6F6F"/>
+                            </svg>
+                            Advanced AI insights
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="9" height="9" viewBox="0 0 9 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4.935 4.08333L8.16667 7.315V8.16667H7.315L4.08333 4.935L0.851667 8.16667H0V7.315L3.23167 4.08333L0 0.851667V0H0.851667L4.08333 3.23167L7.315 0H8.16667V0.851667L4.935 4.08333Z" fill="#6F6F6F"/>
+                            </svg>
+                            Seamless integration
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="11" height="8" viewBox="0 0 11 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.2083 0.8225L3.20833 7.8225L0 4.61417L0.8225 3.79167L3.20833 6.17167L9.38583 0L10.2083 0.8225Z" fill="#6F6F6F"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                        <div class="flex items-center gap-x-4 px-7 py-8 border-t-gray-200 border-t-[0.5px] text-xs">
+                            <svg width="9" height="9" viewBox="0 0 9 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4.935 4.08333L8.16667 7.315V8.16667H7.315L4.08333 4.935L0.851667 8.16667H0V7.315L3.23167 4.08333L0 0.851667V0H0.851667L4.08333 3.23167L7.315 0H8.16667V0.851667L4.935 4.08333Z" fill="#6F6F6F"/>
+                            </svg>
+                            Ultra-fast browsing
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="overflow-hidden reveal fade-up" id="qoute">
+        <div class="mx-auto px-6 lg:px-8 py-10 md:py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 gap-md-4">
+                <div>
+                    <img src="./img/bharath-kumar.jpg" alt="See the Big Picture" class="rounded-4xl object-cover h-[420px] md:h-[720px] lg:h-full">
+                </div>
+                <div class="px-0 md:px-10 py-10 border-t-gray-200 border-t-[0.5px]">                    
+                    <blockquote class="text-3xl md:text-5xl font-crimson mb-12">“I was skeptical, but Area has completely transformed the way I manage my business. The data visualizations are so clear and intuitive, and the platform is so easy to use. I can't imagine running my company without it.”</blockquote>
+                    <div class="flex lg:block gap-4 items-center">
+                        <p class="text-gray text-sm leading-normal">John Smith</p>
+                        <p class="text-brand text-xs">Head of Data</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="overflow-hidden">
+        <div class="mx-auto px-6 lg:px-8">
+            <div class="py-10 border-t-gray-200 border-t-[0.5px] md:flex justify-between align-middle" id="success">
+                <h2 class="font-crimson text-4xl md:text-5xl lg:text-6xl leading-normal">Map Your Success</h2>
+                <a href="#" class="rounded-full px-5.5 py-3.5 text-black tracking-tight bg-olive-light hover:text-white hover:bg-brand-light text-sm/5 font-semibold inline-block my-5">Discover More</a>
+            </div>
+            <div class="mx-auto">
+                <div class="overscroll-x-auto md:overscroll-x-none overflow-y-hidden md:overflow-y-none scroll-horizontal md:grid md:grid-cols-3 md:gap-4">
+                    <div class="py-10 pr-7 border-t-gray-200 border-t-[0.5px]">
+                        <div class="text-6xl md:text-[80px] text-gray-400 mb-12">01</div>
+                        <h3 class="mb-5 font-crimson text-lg">Get Started</h3>
+                        <p class="text-gray-500 text-sm">With our intuitive setup, you’re up and running in minutes.</p>
+                    </div>
+                    <div class="py-10 pr-7 border-t-gray-200 border-t-[0.5px]">
+                        <div class="text-6xl md:text-[80px] text-gray-400 mb-12">02</div>
+                        <h3 class="mb-5 font-crimson text-lg">Customize and Configure</h3>
+                        <p class="text-gray-500 text-sm">Adapt Area to your specific requirements and preferences.</p>
+                    </div>
+                    <div class="py-10 pr-7 border-t-gray-200 border-t-[0.5px]">
+                        <div class="text-6xl md:text-[80px] text-gray-400 mb-12">03</div>
+                        <h3 class="mb-5 font-crimson text-lg">Grow Your Business</h3>
+                        <p class="text-gray-500 text-sm">Make informed decisions to exceed your goals.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="my-8 my-lg-16 reveal fade-up">
+                <img src="./img/alex-siale.jpg" alt="Success" class="rounded-4xl object-cover h-[550px] h-md-[620px] w-full">
+            </div>
+        </div>
+    </section>
+    <section class="reveal fade-up" id="contact">
+        <div class="mx-auto px-6 lg:px-8">
+            <div class="py-28 sm:py-40 lg:py-48 border-t-gray-200 border-t-[0.5px]">
+                <div class="text-center max-w-2xl mx-auto">
+                    <h4 class="font-crimson text-4xl md:text-5xl lg:text-6xl leading-normal">Connect with us</h4>
+                    <p class="mt-8 text-gray-500 text-sm">Schedule a quick call to learn how Area can turn your regional data into a powerful advantage.</p>
+                    <div class="mt-10">
+                        <a href="#" class="rounded-full px-5.5 py-3.5 text-white tracking-tight bg-brand hover:text-black hover:bg-brand-light text-sm/5 font-semibold inline-block group w-full">Learn more <span aria-hidden="true" class="inline-block group-hover:-translate-y-1 transition-transform duration-700">&nearr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="mx-auto px-6 lg:px-8">
+        <div class="py-10 border-t-gray-200 border-t-[0.5px]">
+            <div class="text-brand text-xs flex justify-between align-middle">
+                <div>&copy; Area 2025</div>
+                <div>All rights reserved</div>
+            </div>
+        </div>
+
+    </footer>
+    <script src="src/custom.js"></script>
+</body>
+</html>
